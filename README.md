@@ -1,0 +1,2 @@
+# deepseek-key-Rescue
+因为有时候会有小白不小心把deepseek官key泄露在互联网上，而deepseek有github上扫描泄露key封禁的机制，所以想通过这个原理抢救意外泄露的key
